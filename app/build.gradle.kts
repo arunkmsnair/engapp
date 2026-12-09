@@ -9,7 +9,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.trinity.englishpadikkam"
+        applicationId = "com.trinity.englishpadikkam.spoken"
         minSdk = 26
         targetSdk = 34
         versionCode = 3
