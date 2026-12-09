@@ -1,0 +1,10 @@
+<resources>
+    <color name="app_bg">#FFFBF2</color>
+    <color name="icon_bg">#1565C0</color>
+    <color name="status_bar">#0D47A1</color>
+
+    <style name="Theme.EnglishPadikkam" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowBackground">@color/app_bg</item>
+    </style>
+</resources>
